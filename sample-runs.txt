@@ -1,0 +1,11 @@
+Sample run 1:
+Enter a number: -5
+The answer is: -8
+
+Sample run 2:
+Enter a number: 5
+The answer is: 33
+
+Sample run 3:
+Enter a number: 11
+The answer is: 605
